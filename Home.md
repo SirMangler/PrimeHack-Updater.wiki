@@ -1,1 +1,1 @@
-Welcome to the PrimeHack-Updater wiki!
+# [PrimeHack Wiki](https://github.com/shiiion/dolphin/wiki)
